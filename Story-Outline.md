@@ -2,11 +2,11 @@
 ## A group goes to a spooky location. 
 ### _What we need_
 * Characters 
-- A group of older friends 
+  > _A group of older friends_
 * Location
-- Abandoned school up for demolition
+  > _Abandoned school up for demolition_
 * Reason for going
-- meeting up to relive old memories before their school is torn down
+  > _meeting up to relive old memories before their school is torn down_
 
 # Middle
 ## The group splits up, starts dying
