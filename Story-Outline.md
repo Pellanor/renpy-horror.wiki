@@ -8,11 +8,15 @@
 * Reason for going
   > _meeting up to relive old memories before their school is torn down_
 
+***
+
 # Middle
 ## The group splits up, starts dying
 ### _What we need_
 * Why do people split up?
 * Why do they start dying? 
+
+***
 
 # End
 ## The situation is resolved in some fashion
